@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ragidup",
+    "nama": "Ulos Ragidup",
+    "kategori": "Ragidup",
+    "harga": 650000,
+    "ukuran": "[PANJANG x LEBAR] cm",
+    "bahan": "[BAHAN]",
+    "makna": "Ragidup berarti kehidupan. Ulos ini diberikan dengan harapan penerimanya hidup sejahtera dan sehat.",
+    "foto": "assets/img/placeholder.svg",
+    "alt": "Ulos Ragidup merah dengan garis hitam dan putih",
+    "unggulan": true
+  },
+  {
+    "id": "sadum",
+    "nama": "Ulos Sadum",
+    "kategori": "Sadum",
+    "harga": 450000,
+    "ukuran": "[PANJANG x LEBAR] cm",
+    "bahan": "[BAHAN]",
+    "makna": "Warnanya cerah dan melambangkan sukacita. Cocok untuk hadiah dan menyambut tamu.",
+    "foto": "assets/img/placeholder.svg",
+    "alt": "Ulos Sadum berwarna-warni",
+    "unggulan": true
+  },
+  {
+    "id": "mangiring",
+    "nama": "Ulos Mangiring",
+    "kategori": "Mangiring",
+    "harga": 500000,
+    "ukuran": "[PANJANG x LEBAR] cm",
+    "bahan": "[BAHAN]",
+    "makna": "Garis-garisnya beriringan, melambangkan harapan keturunan yang terus berlanjut.",
+    "foto": "assets/img/placeholder.svg",
+    "alt": "Ulos Mangiring bergaris hitam dan merah",
+    "unggulan": true
+  },
+  {
+    "id": "sibolang",
+    "nama": "Ulos Sibolang",
+    "kategori": "Sibolang",
+    "harga": 550000,
+    "ukuran": "[PANJANG x LEBAR] cm",
+    "bahan": "[BAHAN]",
+    "makna": "[ISI MAKNA SESUAI SUMBER KALIAN]",
+    "foto": "assets/img/placeholder.svg",
+    "alt": "Ulos Sibolang",
+    "unggulan": false
+  },
+  {
+    "id": "bintang-maratur",
+    "nama": "Ulos Bintang Maratur",
+    "kategori": "Bintang Maratur",
+    "harga": 600000,
+    "ukuran": "[PANJANG x LEBAR] cm",
+    "bahan": "[BAHAN]",
+    "makna": "Bintang yang tersusun rapi, melambangkan keteraturan dan keharmonisan keluarga.",
+    "foto": "assets/img/placeholder.svg",
+    "alt": "Ulos Bintang Maratur bermotif bintang",
+    "unggulan": false
+  },
+  {
+    "id": "selendang",
+    "nama": "Selendang Ulos",
+    "kategori": "Selendang",
+    "harga": 250000,
+    "ukuran": "[PANJANG x LEBAR] cm",
+    "bahan": "[BAHAN]",
+    "makna": "Selendang bermotif ulos untuk dipakai sehari-hari atau acara resmi.",
+    "foto": "assets/img/placeholder.svg",
+    "alt": "Selendang ulos hitam dengan garis emas",
+    "unggulan": false
+  },
+  {
+    "id": "dompet",
+    "nama": "Dompet Motif Ulos",
+    "kategori": "Tas & Dompet",
+    "harga": 120000,
+    "ukuran": "[PANJANG x LEBAR] cm",
+    "bahan": "[BAHAN]",
+    "makna": "Produk turunan yang memakai kain ulos agar mudah dipakai sehari-hari.",
+    "foto": "assets/img/placeholder.svg",
+    "alt": "Dompet berbahan kain ulos",
+    "unggulan": false
+  },
+  {
+    "id": "tas",
+    "nama": "Tas Motif Ulos",
+    "kategori": "Tas & Dompet",
+    "harga": 300000,
+    "ukuran": "[PANJANG x LEBAR] cm",
+    "bahan": "[BAHAN]",
+    "makna": "Produk turunan yang memakai kain ulos agar mudah dipakai sehari-hari.",
+    "foto": "assets/img/placeholder.svg",
+    "alt": "Tas berbahan kain ulos",
+    "unggulan": false
+  }
+]
