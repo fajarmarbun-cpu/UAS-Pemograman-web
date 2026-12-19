@@ -176,3 +176,26 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 .kartu__nama { font-size: 1.375rem; }
 .kartu__harga { font-weight: 600; font-size: 1.125rem; }
 .kartu .tombol { justify-self: start; margin-top: var(--s1); }
+
+/* ===== Katalog ===== */
+.judul-halaman { display: grid; gap: var(--s1); padding-block: var(--s6) var(--s3); }
+.judul-halaman__sub { font-size: 1.125rem; color: var(--teks2); max-width: 36rem; }
+.bagian-katalog { padding-bottom: var(--s8); }
+.alat-katalog { display: grid; gap: var(--s3); margin-bottom: var(--s3); }
+.cari { display: grid; gap: var(--s1); max-width: 28rem; }
+.cari label { font-weight: 600; }
+.cari input {
+  min-height: 48px; padding: 0 var(--s2);
+  font: 400 1rem var(--font-isi); color: var(--netral);
+  background: var(--putih); border: 2px solid var(--input); border-radius: 4px;
+}
+.filter { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.filter__tombol {
+  min-height: 44px; padding: 0 var(--s2);
+  font: 500 1rem var(--font-isi); color: var(--netral);
+  background: var(--putih); border: 2px solid var(--garis2); border-radius: 999px;
+  cursor: pointer; transition: border-color .2s ease, background .2s ease;
+}
+.filter__tombol:hover { border-color: var(--utama); }
+.filter__tombol[aria-pressed="true"] { background: var(--utama); border-color: var(--utama); color: var(--latar); }
+.info-hasil { margin-bottom: var(--s3); color: var(--teks2); }
