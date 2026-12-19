@@ -153,3 +153,26 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
   .menu { flex-direction: column; gap: 0; padding: var(--s1) var(--s3); }
   .menu a { padding: var(--s2) 0; font-size: 1.125rem; border-bottom: 1px solid var(--garis); }
 }
+
+/* ===== Kartu produk ===== */
+.grid-kartu {
+  display: grid; gap: var(--s3);
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+}
+.kartu {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--putih); border: 1px solid var(--garis);
+  border-radius: var(--r); box-shadow: var(--bayang);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.kartu:hover { transform: translateY(-4px); box-shadow: var(--bayang-naik); }
+.kartu__foto { margin: 0; background: var(--foto); }
+.kartu__foto img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.kartu__isi { display: grid; gap: var(--s1); align-content: start; flex: 1; padding: var(--s3); }
+.kartu__kategori {
+  font-size: .875rem; font-weight: 600;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--utama);
+}
+.kartu__nama { font-size: 1.375rem; }
+.kartu__harga { font-weight: 600; font-size: 1.125rem; }
+.kartu .tombol { justify-self: start; margin-top: var(--s1); }
