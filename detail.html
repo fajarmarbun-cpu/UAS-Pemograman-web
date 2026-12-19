@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detail Produk | Ulos Toba</title>
+  <meta name="description" content="Detail ulos Batak: harga, ukuran, bahan, dan makna motif.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="lewati" href="#isi">Lewati ke konten utama</a>
+
+  <header class="header">
+    <div class="wadah header__isi">
+      <a class="logo" href="index.html" aria-label="Ulos Toba, ke beranda">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l10 10-10 10L2 12z" fill="currentColor"/><path d="M12 7l5 5-5 5-5-5z" fill="#C9962B"/></svg>
+        Ulos Toba
+      </a>
+      <nav class="navigasi" id="menu-utama" aria-label="Menu utama">
+        <ul class="menu">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="keranjang.html">Fitur</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+      <a class="tombol tombol--garis tombol--kecil" href="login.html">Masuk</a>
+      <button class="hamburger" type="button" aria-controls="menu-utama" aria-expanded="false" aria-label="Buka menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="isi">
+    <section class="detail-halaman wadah">
+      <a class="tautan-kembali" href="katalog.html">&larr; Kembali ke katalog</a>
+      <div class="detail" id="isi-detail" aria-live="polite">
+        <p>Memuat produk...</p>
+      </div>
+    </section>
+
+    <section class="bagian wadah" id="bagian-terkait" aria-labelledby="judul-terkait" hidden>
+      <div class="bagian__kepala">
+        <h2 id="judul-terkait">Ulos Terkait</h2>
+      </div>
+      <div class="grid-kartu" id="daftar-terkait"></div>
+    </section>
+  </main>
+
+  <div class="pita" aria-hidden="true"></div>
+  <footer class="footer">
+    <div class="wadah footer__isi">
+      <div>
+        <p class="footer__nama">Ulos Toba</p>
+        <p>Kerajinan tenun lokal dari Sumatera Utara.</p>
+      </div>
+      <div>
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Hubungi kami</h2>
+        <ul>
+          <li>WhatsApp [NOMOR]</li>
+          <li>[EMAIL]</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__hak">© <span id="tahun">2026</span> Ulos Toba. Seluruh hak cipta dilindungi.</p>
+  </footer>
+  <script src="assets/js/produk.js" defer></script>
+  <script src="assets/js/detail.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

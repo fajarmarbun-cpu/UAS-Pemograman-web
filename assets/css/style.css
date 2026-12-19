@@ -199,3 +199,38 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 .filter__tombol:hover { border-color: var(--utama); }
 .filter__tombol[aria-pressed="true"] { background: var(--utama); border-color: var(--utama); color: var(--latar); }
 .info-hasil { margin-bottom: var(--s3); color: var(--teks2); }
+
+/* ===== Detail produk ===== */
+.detail-halaman { padding-block: var(--s4) var(--s6); }
+.tautan-kembali {
+  display: inline-block; margin-bottom: var(--s3);
+  font-weight: 600; color: var(--utama);
+  border-bottom: 2px solid var(--aksen); padding-bottom: 4px;
+}
+.detail {
+  display: grid; gap: var(--s6); align-items: start;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+}
+.detail__foto { margin: 0; }
+.detail__foto img {
+  width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
+  border-radius: var(--r); box-shadow: var(--bayang-naik);
+}
+.detail__info { display: grid; gap: var(--s2); justify-items: start; }
+.detail__harga { font-size: 1.75rem; font-weight: 600; color: var(--utama); }
+.detail__spek {
+  display: grid; grid-template-columns: max-content 1fr;
+  gap: var(--s1) var(--s3); margin: 0;
+}
+.detail__spek dt { font-weight: 600; }
+.detail__spek dd { margin: 0; color: var(--teks2); }
+.detail__judul-makna { font-size: 1.375rem; margin-top: var(--s1); }
+.detail__beli { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--s2); }
+.jumlah { display: grid; gap: var(--s1); }
+.jumlah label { font-weight: 600; }
+.jumlah input {
+  width: 96px; min-height: 48px; padding: 0 var(--s2);
+  font: 400 1rem var(--font-isi); color: var(--netral);
+  background: var(--putih); border: 2px solid var(--input); border-radius: 4px;
+}
+.pesan-keranjang { color: var(--teks2); min-height: 1.5em; }
