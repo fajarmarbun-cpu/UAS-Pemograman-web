@@ -1,0 +1,115 @@
+/* ===== Ulos Toba - style.css ===== */
+
+/* ---- Variabel (semua warna dan jarak ditulis di sini saja) ---- */
+:root {
+  --utama: #8B1E1E;
+  --aksen: #C9962B;
+  --netral: #1F1A17;
+  --latar: #FAF6F0;
+  --putih: #FFFFFF;
+  --garis: #E6DFD3;
+  --garis2: #D8D0C4;
+  --teks2: #5A4E46;
+  --input: #8A7F74;
+  --foto: #EFE8DC;
+  --font-judul: 'Playfair Display', Georgia, serif;
+  --font-isi: 'Inter', system-ui, sans-serif;
+  --r: 8px;
+  --bayang: 0 1px 3px rgba(31, 26, 23, .12);
+  --bayang-naik: 0 8px 24px rgba(31, 26, 23, .16);
+  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s6: 48px; --s8: 64px;
+}
+
+/* ---- Reset dan dasar ---- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font-isi);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--netral);
+  background: var(--latar);
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+p { margin: 0; }
+h1, h2, h3 { font-family: var(--font-judul); line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(2rem, 5vw, 3.25rem); }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+:focus-visible { outline: 3px solid var(--utama); outline-offset: 2px; }
+
+/* ---- Pembantu ---- */
+.wadah { width: min(1200px, 100% - 48px); margin-inline: auto; }
+.bagian { padding-block: var(--s8); }
+.label-kecil {
+  font-size: .875rem; font-weight: 600;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--utama);
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+.lewati {
+  position: absolute; left: var(--s2); top: -100px; z-index: 30;
+  background: var(--utama); color: var(--latar); padding: var(--s1) var(--s2);
+}
+.lewati:focus { top: var(--s1); }
+
+/* ---- Tombol ---- */
+.tombol {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 0 var(--s3);
+  border: 2px solid var(--utama); border-radius: 4px;
+  font: 600 1rem var(--font-isi); cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.tombol:hover { transform: translateY(-2px); box-shadow: 0 4px 16px rgba(31, 26, 23, .2); }
+.tombol--utama { background: var(--utama); color: var(--latar); }
+.tombol--garis { background: transparent; color: var(--utama); }
+.tombol--kecil { min-height: 44px; }
+.tombol--penuh { width: 100%; }
+
+/* ---- Header ---- */
+.header {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--putih); border-bottom: 1px solid var(--garis);
+}
+.header__isi { display: flex; align-items: center; gap: var(--s2); min-height: 72px; }
+.logo {
+  display: flex; align-items: center; gap: var(--s1);
+  margin-right: auto; font: 700 1.5rem var(--font-judul); color: var(--utama);
+}
+.logo svg { flex: none; }
+.menu { display: flex; gap: var(--s4); list-style: none; margin: 0; padding: 0; }
+.menu a {
+  display: block; padding: var(--s1) 0; font-weight: 500;
+  border-bottom: 3px solid transparent; transition: border-color .2s ease;
+}
+.menu a:hover { border-color: var(--garis); }
+.menu a[aria-current="page"] { border-color: var(--aksen); font-weight: 600; }
+
+/* ---- Pita motif dan footer ---- */
+.pita {
+  height: 16px; background-color: var(--netral);
+  background-image:
+    linear-gradient(135deg, var(--aksen) 25%, transparent 25%),
+    linear-gradient(225deg, var(--aksen) 25%, transparent 25%),
+    linear-gradient(315deg, var(--aksen) 25%, transparent 25%),
+    linear-gradient(45deg, var(--aksen) 25%, transparent 25%);
+  background-size: 16px 16px;
+  background-position: -8px 0, -8px 0, 0 0, 0 0;
+}
+.footer { background: var(--netral); color: var(--garis2); }
+.footer__isi {
+  display: grid; gap: var(--s4); padding-block: var(--s6);
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+.footer__nama { font: 700 1.5rem var(--font-judul); color: var(--latar); margin-bottom: var(--s1); }
+.footer h2 { font: 600 1rem var(--font-isi); color: var(--latar); margin-bottom: var(--s1); }
+.footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s1); }
+.footer a:hover { color: var(--aksen); }
+.footer__hak {
+  border-top: 1px solid rgba(250, 246, 240, .2);
+  text-align: center; padding: var(--s2); font-size: .875rem;
+}
