@@ -286,3 +286,30 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
   .baris__aksi { grid-column: 1 / -1; grid-auto-flow: column; justify-content: space-between; align-items: center; justify-items: start; }
   .ringkasan { position: static; }
 }
+
+/* ===== Data penerima ===== */
+.langkah {
+  display: flex; flex-wrap: wrap; gap: var(--s1) var(--s3);
+  list-style: none; margin: 0 0 var(--s2); padding: 0; color: var(--teks2);
+}
+.langkah [aria-current="step"] { color: var(--utama); font-weight: 600; border-bottom: 3px solid var(--aksen); }
+.form-penerima { display: grid; gap: var(--s3); }
+.form-penerima fieldset {
+  display: grid; gap: var(--s2); margin: 0; padding: var(--s3);
+  background: var(--putih); border: 1px solid var(--garis); border-radius: var(--r);
+}
+.form-penerima legend { padding: 0 var(--s1); font: 700 1.375rem var(--font-judul); }
+.kolom-form { display: grid; gap: var(--s2); grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+.isian { display: grid; gap: var(--s1); }
+.isian label { font-weight: 600; }
+.isian input, .isian textarea {
+  min-height: 48px; padding: var(--s1) var(--s2); width: 100%;
+  font: 400 1rem var(--font-isi); color: var(--netral);
+  background: var(--putih); border: 2px solid var(--input); border-radius: 4px;
+}
+.isian textarea { resize: vertical; }
+.centang, .pilihan { display: flex; align-items: center; gap: var(--s1); min-height: 44px; }
+.centang input, .pilihan input { width: 24px; height: 24px; accent-color: var(--utama); }
+.ringkasan__daftar { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s1); }
+.ringkasan__daftar li { display: flex; justify-content: space-between; gap: var(--s2); }
+.pesan-form { color: var(--teks2); min-height: 1.5em; }

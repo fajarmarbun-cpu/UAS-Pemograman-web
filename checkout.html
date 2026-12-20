@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Penerima | Ulos Toba</title>
+  <meta name="description" content="Isi data penerima dan alamat tujuan, lalu kirim pesanan ulos lewat WhatsApp.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="lewati" href="#isi">Lewati ke konten utama</a>
+
+  <header class="header">
+    <div class="wadah header__isi">
+      <a class="logo" href="index.html" aria-label="Ulos Toba, ke beranda">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l10 10-10 10L2 12z" fill="currentColor"/><path d="M12 7l5 5-5 5-5-5z" fill="#C9962B"/></svg>
+        Ulos Toba
+      </a>
+      <nav class="navigasi" id="menu-utama" aria-label="Menu utama">
+        <ul class="menu">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="keranjang.html" aria-current="page">Fitur</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+      <a class="tombol tombol--garis tombol--kecil" href="login.html">Masuk</a>
+      <button class="hamburger" type="button" aria-controls="menu-utama" aria-expanded="false" aria-label="Buka menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="isi">
+    <section class="judul-halaman wadah">
+      <ol class="langkah" aria-label="Tahap pemesanan">
+        <li>1. Keranjang</li>
+        <li aria-current="step">2. Data Penerima</li>
+        <li>3. Pesan via WhatsApp</li>
+      </ol>
+      <h1>Data Penerima</h1>
+      <p class="judul-halaman__sub">Isi data tujuan pengiriman. Tanda * wajib diisi.</p>
+    </section>
+
+    <section class="wadah keranjang" aria-label="Formulir pemesanan">
+      <form id="form-penerima" class="form-penerima">
+        <fieldset>
+          <legend>Data penerima</legend>
+          <div class="isian">
+            <label for="nama">Nama penerima *</label>
+            <input type="text" id="nama" name="nama" required autocomplete="name">
+          </div>
+          <div class="isian">
+            <label for="telepon">Nomor telepon atau WhatsApp *</label>
+            <input type="tel" id="telepon" name="telepon" required inputmode="tel" autocomplete="tel" pattern="[0-9+ ]{9,16}" title="Isi 9 sampai 16 angka, boleh diawali +">
+          </div>
+          <div class="isian">
+            <label for="email">Email (opsional)</label>
+            <input type="email" id="email" name="email" autocomplete="email">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Alamat penerima</legend>
+          <div class="isian">
+            <label for="alamat">Alamat lengkap penerima *</label>
+            <textarea id="alamat" name="alamat" rows="3" required autocomplete="street-address"></textarea>
+          </div>
+          <div class="kolom-form">
+            <div class="isian">
+              <label for="provinsi">Provinsi *</label>
+              <input type="text" id="provinsi" name="provinsi" required autocomplete="address-level1">
+            </div>
+            <div class="isian">
+              <label for="kota">Kota atau kabupaten *</label>
+              <input type="text" id="kota" name="kota" required autocomplete="address-level2">
+            </div>
+            <div class="isian">
+              <label for="kecamatan">Kecamatan *</label>
+              <input type="text" id="kecamatan" name="kecamatan" required>
+            </div>
+            <div class="isian">
+              <label for="kodepos">Kode pos *</label>
+              <input type="text" id="kodepos" name="kodepos" required inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" title="Isi 5 angka">
+            </div>
+          </div>
+          <div class="isian">
+            <label for="catatan">Catatan untuk penjual (opsional)</label>
+            <textarea id="catatan" name="catatan" rows="2"></textarea>
+          </div>
+          <div class="centang">
+            <input type="checkbox" id="simpan" name="simpan">
+            <label for="simpan">Simpan alamat ini untuk pesanan berikutnya</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Metode pengiriman</legend>
+          <div class="pilihan">
+            <input type="radio" id="kirim-reguler" name="pengiriman" value="reguler" checked>
+            <label for="kirim-reguler">Reguler (perkiraan [XX] hari)</label>
+          </div>
+          <div class="pilihan">
+            <input type="radio" id="kirim-ekspres" name="pengiriman" value="ekspres">
+            <label for="kirim-ekspres">Ekspres (perkiraan [XX] hari)</label>
+          </div>
+          <div class="pilihan">
+            <input type="radio" id="kirim-ambil" name="pengiriman" value="ambil">
+            <label for="kirim-ambil">Ambil di toko</label>
+          </div>
+        </fieldset>
+      </form>
+
+      <aside class="ringkasan" aria-labelledby="judul-ringkasan">
+        <h2 id="judul-ringkasan">Ringkasan pesanan</h2>
+        <ul class="ringkasan__daftar" id="daftar-ringkasan"></ul>
+        <p id="info-kosong" hidden>Keranjangmu masih kosong. <a class="tautan-garis" href="katalog.html">Pilih ulos dulu</a></p>
+        <dl>
+          <dt>Subtotal</dt>
+          <dd id="subtotal">Rp 0</dd>
+          <dt>Ongkir</dt>
+          <dd id="ongkir">Rp 0</dd>
+          <dt class="ringkasan__total">Total</dt>
+          <dd class="ringkasan__total" id="total">Rp 0</dd>
+        </dl>
+        <button type="submit" form="form-penerima" class="tombol tombol--utama tombol--penuh">Pesan via WhatsApp</button>
+        <p class="pesan-form" id="pesan-form" aria-live="polite"></p>
+        <a class="tautan-garis" href="keranjang.html">Kembali ke keranjang</a>
+      </aside>
+    </section>
+  </main>
+
+  <div class="pita" aria-hidden="true"></div>
+  <footer class="footer">
+    <div class="wadah footer__isi">
+      <div>
+        <p class="footer__nama">Ulos Toba</p>
+        <p>Kerajinan tenun lokal dari Sumatera Utara.</p>
+      </div>
+      <div>
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Hubungi kami</h2>
+        <ul>
+          <li>WhatsApp [081977429360]</li>
+          <li>[tokoonlineulosbatak@gmail.com]</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__hak">© <span id="tahun">2026</span> Ulos Toba. Seluruh hak cipta dilindungi.</p>
+  </footer>
+  <script src="assets/js/produk.js" defer></script>
+  <script src="assets/js/keranjang.js" defer></script>
+  <script src="assets/js/checkout.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
