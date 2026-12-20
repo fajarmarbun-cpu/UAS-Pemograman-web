@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontak | Ulos Toba</title>
+  <meta name="description" content="Hubungi Ulos Toba: kirim pesan, lihat alamat toko, dan kenali tim kami.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="lewati" href="#isi">Lewati ke konten utama</a>
+
+  <header class="header">
+    <div class="wadah header__isi">
+      <a class="logo" href="index.html" aria-label="Ulos Toba, ke beranda">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l10 10-10 10L2 12z" fill="currentColor"/><path d="M12 7l5 5-5 5-5-5z" fill="#C9962B"/></svg>
+        Ulos Toba
+      </a>
+      <nav class="navigasi" id="menu-utama" aria-label="Menu utama">
+        <ul class="menu">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="keranjang.html">Fitur</a></li>
+          <li><a href="kontak.html" aria-current="page">Kontak</a></li>
+        </ul>
+      </nav>
+      <a class="tombol tombol--garis tombol--kecil" href="login.html">Masuk</a>
+      <button class="hamburger" type="button" aria-controls="menu-utama" aria-expanded="false" aria-label="Buka menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="isi">
+    <section class="judul-halaman wadah">
+      <p class="label-kecil">Hubungi kami</p>
+      <h1>Kontak dan Tim</h1>
+      <p class="judul-halaman__sub">Ada pertanyaan tentang ulos? Tulis pesan di bawah atau hubungi kami lewat WhatsApp.</p>
+    </section>
+
+    <section class="wadah kontak" aria-label="Formulir dan info toko">
+      <form id="form-kontak" class="form-kontak">
+        <h2>Kirim pesan</h2>
+        <div class="isian">
+          <label for="nama">Nama *</label>
+          <input type="text" id="nama" name="nama" required autocomplete="name">
+        </div>
+        <div class="isian">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+        <div class="isian">
+          <label for="pesan">Pesan *</label>
+          <textarea id="pesan" name="pesan" rows="5" required minlength="10"></textarea>
+        </div>
+        <button type="submit" class="tombol tombol--utama">Simpan Pesan</button>
+        <p class="pesan-form" id="status-kontak" aria-live="polite"></p>
+      </form>
+
+      <aside class="info-toko" aria-labelledby="judul-info">
+        <h2 id="judul-info">Info toko</h2>
+        <dl>
+          <dt>Alamat</dt>
+          <dd>[ALAMAT TOKO]</dd>
+          <dt>WhatsApp</dt>
+          <dd><a href="https://wa.me/6281977429360">081977429360</a></dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:tokoonlineulosbatak@gmail.com">tokoonlineulosbatak@gmail.com</a></dd>
+          <dt>Jam layanan</dt>
+          <dd>[JAM LAYANAN]</dd>
+        </dl>
+        <div class="peta" role="img" aria-label="Peta lokasi toko, menyusul">Peta lokasi menyusul</div>
+      </aside>
+    </section>
+
+    <section class="bagian wadah" aria-labelledby="judul-tim">
+      <div class="bagian__kepala">
+        <h2 id="judul-tim">Tim kami</h2>
+      </div>
+      <div class="tim">
+        <article class="anggota">
+          <h3>Fajar Kristian Marbun</h3>
+          <p>NIM 250305047</p>
+          <p>[ISI TUGAS]</p>
+        </article>
+        <article class="anggota">
+          <h3>Yuyun Afrida Sari Lumbantobing</h3>
+          <p>NIM 250305046</p>
+          <p>[ISI TUGAS]</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="bagian wadah" aria-labelledby="judul-pesan">
+      <div class="bagian__kepala">
+        <h2 id="judul-pesan">Pesan tersimpan</h2>
+        <button type="button" class="tombol-hapus" id="hapus-pesan" hidden>Hapus semua pesan</button>
+      </div>
+      <p id="pesan-kosong">Belum ada pesan.</p>
+      <ul class="daftar-pesan" id="daftar-pesan"></ul>
+    </section>
+  </main>
+
+  <div class="pita" aria-hidden="true"></div>
+  <footer class="footer">
+    <div class="wadah footer__isi">
+      <div>
+        <p class="footer__nama">Ulos Toba</p>
+        <p>Kerajinan tenun lokal dari Sumatera Utara.</p>
+      </div>
+      <div>
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Hubungi kami</h2>
+        <ul>
+          <li>WhatsApp <a href="https://wa.me/6281977429360">081977429360</a></li>
+          <li><a href="mailto:tokoonlineulosbatak@gmail.com">tokoonlineulosbatak@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__hak">© <span id="tahun">2026</span> Ulos Toba. Seluruh hak cipta dilindungi.</p>
+  </footer>
+  <script src="assets/js/kontak.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

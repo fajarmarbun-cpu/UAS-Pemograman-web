@@ -349,3 +349,42 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 
 /* ===== Perbaikan footer ===== */
 .footer li { overflow-wrap: anywhere; }
+
+/* ===== Kontak dan tim ===== */
+.kontak {
+  display: grid; gap: var(--s4); align-items: start;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+}
+.form-kontak, .info-toko {
+  display: grid; gap: var(--s2); padding: var(--s3);
+  background: var(--putih); border: 1px solid var(--garis);
+  border-radius: var(--r); box-shadow: var(--bayang);
+}
+.form-kontak h2, .info-toko h2 { font-size: 1.5rem; }
+.form-kontak .tombol { justify-self: start; }
+.info-toko dl { display: grid; gap: var(--s1); margin: 0; }
+.info-toko dt { font-weight: 600; }
+.info-toko dd { margin: 0 0 var(--s1); color: var(--teks2); overflow-wrap: anywhere; }
+.info-toko a { color: var(--utama); text-decoration: underline; }
+.peta {
+  display: grid; place-items: center; min-height: 200px;
+  background: var(--foto); border: 2px dashed var(--garis2);
+  border-radius: var(--r); color: var(--teks2);
+}
+.tim { display: grid; gap: var(--s3); grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
+.anggota {
+  display: grid; gap: var(--s1); padding: var(--s3);
+  background: var(--putih); border: 1px solid var(--garis);
+  border-radius: var(--r); box-shadow: var(--bayang);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.anggota:hover { transform: translateY(-4px); box-shadow: var(--bayang-naik); }
+.anggota h3 { font-size: 1.375rem; }
+.anggota p { color: var(--teks2); }
+.daftar-pesan { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
+.pesan-item {
+  display: grid; gap: var(--s1); padding: var(--s2) var(--s3);
+  background: var(--putih); border: 1px solid var(--garis); border-radius: var(--r);
+}
+.pesan-item time, .pesan-item__email { color: var(--teks2); }
+.pesan-item p { overflow-wrap: anywhere; }
