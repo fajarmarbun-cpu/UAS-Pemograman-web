@@ -12,7 +12,7 @@
   if (!form || !daftarEl) return;
 
   // GANTI dengan nomor WhatsApp toko, tanpa tanda + atau spasi, contoh 6281234567890
-  const NOMOR_WA = '62XXXXXXXXXXX';
+  const NOMOR_WA = '6281977429360';
   const KUNCI_ALAMAT = 'ulos-alamat';
 
   // tarif contoh, ganti dengan tarif toko kalian
