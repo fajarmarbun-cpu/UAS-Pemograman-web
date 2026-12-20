@@ -346,3 +346,6 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 }
 .lightbox__aksi button:hover { background: var(--utama); border-color: var(--utama); }
 .lightbox :focus-visible { outline-color: var(--aksen); }
+
+/* ===== Perbaikan footer ===== */
+.footer li { overflow-wrap: anywhere; }
