@@ -1,58 +1,27 @@
 [
   {
-    "foto": "assets/img/placeholder.svg",
-    "alt": "Penenun sedang menenun ulos di alat tenun",
-    "lokasi": "[LOKASI]",
-    "tanggal": "[TANGGAL]",
-    "fotografer": "[NAMA FOTOGRAFER]"
+    "foto": "assets/img/ulos-ragidup.jpg",
+    "alt": "Ulos Ragidup berwarna merah marun dengan panel tengah hijau dan panel bergaris merah muda, kuning, dan hijau",
+    "nama": "Ulos Ragidup"
   },
   {
-    "foto": "assets/img/placeholder.svg",
-    "alt": "Tangan penenun merapikan benang ulos",
-    "lokasi": "[LOKASI]",
-    "tanggal": "[TANGGAL]",
-    "fotografer": "[NAMA FOTOGRAFER]"
+    "foto": "assets/img/ulos-sadum.jpg",
+    "alt": "Ulos Sadum berlatar hijau dengan pinggiran merah dan motif geometris berwarna-warni",
+    "nama": "Ulos Sadum"
   },
   {
-    "foto": "assets/img/placeholder.svg",
-    "alt": "Benang berwarna merah dan hitam yang disiapkan untuk ditenun",
-    "lokasi": "[LOKASI]",
-    "tanggal": "[TANGGAL]",
-    "fotografer": "[NAMA FOTOGRAFER]"
+    "foto": "assets/img/ulos-mangiring.jpg",
+    "alt": "Ulos Mangiring berpinggiran merah dengan bagian tengah bergaris biru, ungu, dan kuning",
+    "nama": "Ulos Mangiring"
   },
   {
-    "foto": "assets/img/placeholder.svg",
-    "alt": "Kain ulos Ragidup yang sudah selesai ditenun",
-    "lokasi": "[LOKASI]",
-    "tanggal": "[TANGGAL]",
-    "fotografer": "[NAMA FOTOGRAFER]"
+    "foto": "assets/img/ulos-sibolang.jpg",
+    "alt": "Ulos Sibolang berwarna biru tua dengan motif zigzag dan pinggiran hitam",
+    "nama": "Ulos Sibolang"
   },
   {
-    "foto": "assets/img/placeholder.svg",
-    "alt": "Tekstur dekat kain ulos bermotif garis",
-    "lokasi": "[LOKASI]",
-    "tanggal": "[TANGGAL]",
-    "fotografer": "[NAMA FOTOGRAFER]"
-  },
-  {
-    "foto": "assets/img/placeholder.svg",
-    "alt": "Ulos dipakai sebagai selendang dalam acara adat",
-    "lokasi": "[LOKASI]",
-    "tanggal": "[TANGGAL]",
-    "fotografer": "[NAMA FOTOGRAFER]"
-  },
-  {
-    "foto": "assets/img/placeholder.svg",
-    "alt": "Deretan ulos yang dijemur atau dipajang",
-    "lokasi": "[LOKASI]",
-    "tanggal": "[TANGGAL]",
-    "fotografer": "[NAMA FOTOGRAFER]"
-  },
-  {
-    "foto": "assets/img/placeholder.svg",
-    "alt": "Produk dompet dan tas dari kain ulos",
-    "lokasi": "[LOKASI]",
-    "tanggal": "[TANGGAL]",
-    "fotografer": "[NAMA FOTOGRAFER]"
+    "foto": "assets/img/ulos-bintang-maratur.jpg",
+    "alt": "Ulos Bintang Maratur berpinggiran merah dengan bagian tengah marun bergaris putih dan pita emas",
+    "nama": "Ulos Bintang Maratur"
   }
 ]

@@ -15,7 +15,7 @@
 
   // lokasi, tanggal, dan fotografer dalam satu kalimat
   function teksKeterangan(f) {
-    return f.lokasi + ' | ' + f.tanggal + ' | Foto: ' + f.fotografer;
+    return f.nama;
   }
 
   // satu foto di grid: tombol berisi gambar, lalu keterangannya
