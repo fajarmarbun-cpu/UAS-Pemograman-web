@@ -427,3 +427,42 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 .teks-bacaan { display: grid; gap: var(--s2); }
 .teks-bacaan > * { max-width: 44rem; }
 .ajakan { display: grid; gap: var(--s2); justify-items: start; padding-bottom: var(--s8); }
+
+/* ===== Animasi ===== */
+.muncul { opacity: 0; transform: translateY(24px); transition: opacity .5s ease, transform .5s ease; }
+.muncul.terlihat { opacity: 1; transform: none; }
+.lencana {
+  display: inline-grid; place-items: center; min-width: 24px; height: 24px;
+  margin-left: var(--s1); padding: 0 6px;
+  font-size: .875rem; font-weight: 600; line-height: 1;
+  color: var(--latar); background: var(--utama); border-radius: 999px;
+}
+.lonjak { animation: lonjak .5s ease; }
+@keyframes lonjak {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.5); }
+  70% { transform: scale(.9); }
+  100% { transform: scale(1); }
+}
+
+/* ===== Responsif layar kecil ===== */
+@media (max-width: 480px) {
+  .wadah { width: min(1200px, 100% - 32px); }
+  .header__isi { gap: var(--s1); }
+  .header .tombol { padding: 0 var(--s2); }
+  .bagian { padding-block: var(--s6); }
+  .hero { padding-block: var(--s4); gap: var(--s4); }
+  .lightbox__aksi button { flex: 1; }
+}
+
+/* ===== Aksesibilitas ===== */
+html { scroll-padding-top: 88px; }
+.footer :focus-visible, .keunggulan :focus-visible, .login__panel :focus-visible { outline-color: var(--aksen); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
