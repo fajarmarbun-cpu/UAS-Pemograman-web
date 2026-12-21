@@ -469,3 +469,6 @@ html { scroll-padding-top: 88px; }
 
 /* ===== Logo ===== */
 .logo img { flex: none; }
+
+/* ===== Tinggi gambar mengikuti rasio ===== */
+img { height: auto; }
